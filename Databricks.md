@@ -2,7 +2,18 @@
 
 <img width="1647" height="855" alt="image" src="https://github.com/user-attachments/assets/963694f6-a69f-4221-9d70-a5f54a21c52d" />
 
-[(refer from microsoft)](https://learn.microsoft.com/en-us/azure/databricks/_extras/documents/reference-architecture-databricks-on-azure.pdf)
+[(refer from microsoft docs)](https://learn.microsoft.com/en-us/azure/databricks/_extras/documents/reference-architecture-databricks-on-azure.pdf)
+
+The Azure reference architecture shows the following Azure-specific services for ingesting, storage, serving, and analysis:
+
+-   Azure Synapse and SQL Server as source systems for Lakehouse Federation
+-   Azure IoT Hub and Azure Event Hubs for streaming ingest
+-   Azure Data Factory for batch ingest
+-   Azure Data Lake Storage Gen 2 (ADLS) as the object storage for data and AI assets
+-   Azure SQL DB and Azure Cosmos DB as operational databases
+-   Azure Purview as the enterprise catalog to which UC exports schema and lineage information
+-   Power BI as the BI tool
+-   Azure OpenAI can be used by Model Serving as an external LLM
 
 ## How it works in Databricks
 
