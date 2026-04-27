@@ -1,6 +1,48 @@
 # Databricks in Azure
 
+https://learn.microsoft.com/en-us/azure/databricks/getting-started/high-level-architecture
+The information was grabbed from the above link
+    
+![](https://learn.microsoft.com/en-us/azure/databricks/_static/images/getting-started/object-hierarchy.png)
+
+
+A Azure Databricks **account** is the top-level construct that you use to manage Azure Databricks across your organization. At the account level, you manage:
+
+-   Identity and access: Users, groups, service principals, and user provisioning.
+-   Workspace management: Create, update, and delete workspaces across multiple regions.
+-   Unity Catalog metastore management: Create and attach metastore to workspaces.
+-   Usage management: Billing, compliance, and policies.
+
+An account can contain multiple workspaces and Unity Catalog metastores.
+
+-   **Workspaces** are the collaboration environment where users run compute workloads such as ingestion, interactive exploration, scheduled jobs, and ML training.
+-   **Unity Catalog metastores** are the central governance system for data assets such as tables and ML models. You organize data in a metastore under a three-level namespace:
+<catalog-name>.<schema-name>.<object-name>
+
+Metastores are attached to workspaces. You can link a single metastore to multiple Azure Databricks workspaces in the same region, giving each workspace the same data view.
+
+## Workspace architecture
+
+Azure Databricks operates out of a **control plane** and a **compute plane**.
+
+-   The **control plane** includes the backend services that Azure Databricks manages in your Azure Databricks account. The control plane is located in the Azure Databricks account, not your cloud account. The web application is in the control plane.
+-   The **compute plane** is where your data is processed. There are two types of compute planes depending on the compute that you are using.
+    
+    -   For serverless compute, the serverless compute resources run in a _serverless compute plane_ in your Azure Databricks account.
+    -   For classic Azure Databricks compute, the compute resources are in your Azure subscription in what is called the _classic compute plane_. This refers to the network in your Azure subscription and its resources.
+
+Metastores are attached to workspaces. You can link a single metastore to multiple Azure Databricks workspaces in the same region, giving each workspace the same data view.
+
+Classic Azure Databricks workspaces have an associated storage account known as the **workspace storage account**. The workspace storage account is in your Azure subscription.
+
+The following diagram describes the general Azure Databricks architecture for classic workspaces.
+
+Serverless workspace architecture
+Workspace storage in serverless workspaces is stored in the workspace's default storage. You can also connect to your cloud storage account to access your data. The following diagram describes the general architecture for serverless workspaces.
+![](https://learn.microsoft.com/en-us/azure/databricks/_static/images/getting-started/architecture-azure.png)
+
 <img width="1647" height="855" alt="image" src="https://github.com/user-attachments/assets/963694f6-a69f-4221-9d70-a5f54a21c52d" />
+
 
 [(refer from microsoft docs)](https://learn.microsoft.com/en-us/azure/databricks/_extras/documents/reference-architecture-databricks-on-azure.pdf)
 
