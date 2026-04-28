@@ -1,5 +1,86 @@
 # Databricks in Azure
 
+<img width="1641" height="345" alt="image" src="https://github.com/user-attachments/assets/8ed5ac34-afc0-4efd-8c3a-43bacc9bad33" />
+
+
+<img width="1436" height="617" alt="image" src="https://github.com/user-attachments/assets/94e5c720-1170-4a1d-88df-93300d47008a" />
+
+
+<img width="1010" height="840" alt="image" src="https://github.com/user-attachments/assets/a0f59e60-ab97-47c0-8368-3a005de94bbf" />
+
+<img width="1862" height="843" alt="image" src="https://github.com/user-attachments/assets/301ff043-9d28-4ac6-bbdc-faf685a0cdea" />
+
+
+<img width="1322" height="850" alt="image" src="https://github.com/user-attachments/assets/09d7f0b1-d823-4215-8d08-588473b908ea" />
+
+
+<img width="1077" height="852" alt="image" src="https://github.com/user-attachments/assets/b71918ee-ce39-4436-a9af-7270cfddd651" />
+
+
+<img width="1670" height="225" alt="image" src="https://github.com/user-attachments/assets/a55cd767-f089-4db9-9cb2-3ab602055a33" />
+
+
+<img width="1778" height="333" alt="image" src="https://github.com/user-attachments/assets/0a1056a8-fefb-4609-9b78-ec196ce69584" />
+
+
+<img width="1495" height="922" alt="image" src="https://github.com/user-attachments/assets/5998155c-ce8e-4b00-bd3f-e471505051df" />
+
+
+<img width="631" height="912" alt="image" src="https://github.com/user-attachments/assets/7550040f-8b2b-4e6e-8d2d-9ff60947370c" />
+
+<img width="728" height="905" alt="image" src="https://github.com/user-attachments/assets/52e36b80-238c-4009-8738-ef16311eac3c" />
+
+
+<img width="1918" height="856" alt="image" src="https://github.com/user-attachments/assets/50bcaba8-a98e-4276-a84a-717b7d1a87a3" />
+
+
+<img width="1908" height="856" alt="image" src="https://github.com/user-attachments/assets/342d4366-51c5-499a-90c4-095ba9e0ede3" />
+
+
+<img width="1862" height="852" alt="image" src="https://github.com/user-attachments/assets/221a0cef-dd8f-4e44-b9e1-1e6b112469d3" />
+
+
+<img width="1490" height="887" alt="image" src="https://github.com/user-attachments/assets/3c45b0ec-1042-44b0-af63-fa2f2ace0842" />
+
+
+<img width="1497" height="907" alt="image" src="https://github.com/user-attachments/assets/23cfcf3c-e33d-43fe-86be-1dc44e5229b1" />
+
+
+<img width="1513" height="908" alt="image" src="https://github.com/user-attachments/assets/d1c472e6-b386-48ae-92a2-e5ba59be4477" />
+
+
+<img width="1890" height="848" alt="image" src="https://github.com/user-attachments/assets/8ce18e27-8740-433c-8e8f-f00ad95952f7" />
+
+
+<img width="1902" height="815" alt="image" src="https://github.com/user-attachments/assets/a98a4cb9-a290-4236-b8f6-d22a4ce8f522" />
+
+
+<img width="1913" height="815" alt="image" src="https://github.com/user-attachments/assets/13959f97-00c3-4b8a-af93-74e44329ef05" />
+
+
+<img width="1516" height="912" alt="image" src="https://github.com/user-attachments/assets/cc12c497-6959-47a3-81ab-73c8cbcf59b7" />
+
+
+<img width="1520" height="896" alt="image" src="https://github.com/user-attachments/assets/2cd72f23-618a-454a-a002-2bf4c5b58689" />
+
+<img width="1512" height="871" alt="image" src="https://github.com/user-attachments/assets/209c95cc-1665-4802-af74-f6601c913adb" />
+
+
+<img width="1601" height="895" alt="image" src="https://github.com/user-attachments/assets/1554e0a3-54b6-4394-ad75-763aa889ccde" />
+
+
+<img width="1917" height="848" alt="image" src="https://github.com/user-attachments/assets/9684f6d1-32d0-4ca7-97e7-08ac2ce5a8a7" />
+
+
+<img width="1905" height="805" alt="image" src="https://github.com/user-attachments/assets/77df0394-89e9-40d3-8780-8a97da3eb22d" />
+
+
+<img width="1797" height="817" alt="image" src="https://github.com/user-attachments/assets/2ff00230-bef8-4b60-81ef-614c8863d584" />
+
+
+<img width="1901" height="835" alt="image" src="https://github.com/user-attachments/assets/c9b9793e-570b-4456-b333-360a75b15756" />
+
+
 https://learn.microsoft.com/en-us/azure/databricks/getting-started/high-level-architecture
 The information was grabbed from the above link
     
@@ -40,6 +121,9 @@ The following diagram describes the general Azure Databricks architecture for cl
 Serverless workspace architecture
 Workspace storage in serverless workspaces is stored in the workspace's default storage. You can also connect to your cloud storage account to access your data. The following diagram describes the general architecture for serverless workspaces.
 ![](https://learn.microsoft.com/en-us/azure/databricks/_static/images/getting-started/architecture-azure.png)
+
+Serverless workspace architecture
+Workspace storage in serverless workspaces is stored in the workspace's default storage. You can also connect to your cloud storage account to access your data. The following diagram describes the general architecture for serverless workspaces.
 
 <img width="1647" height="855" alt="image" src="https://github.com/user-attachments/assets/963694f6-a69f-4221-9d70-a5f54a21c52d" />
 
