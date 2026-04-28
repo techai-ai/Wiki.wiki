@@ -1,7 +1,30 @@
 # Databricks in Azure
 
+To open Azure Databricks from the Azure Portal, follow these steps:
+
+1. Go to Azure Portal using the link below:
+
+     https://portal.azure.com
+
+2. In the top search bar, type Azure Databricks
+
+3. Click Azure Databricks from the search results
+
 <img width="1641" height="345" alt="image" src="https://github.com/user-attachments/assets/8ed5ac34-afc0-4efd-8c3a-43bacc9bad33" />
 
+After you click Azure Databricks from the search results, follow these steps to create a new Azure Databricks workspace.
+
+Azure Databricks Workspace is a cloud-based working environment in Azure where you create and manage Databricks resources like:
+Notebooks, Clusters, Jobs, Workflows, Tables, Libraries, Machine learning experiments.
+
+Azure Databricks Workspace is needed to create, manage, run, and collaborate on big data, ETL, analytics, AI/ML, and Lakehouse workloads in Azure.
+
+In simple words:
+Azure Databricks Workspace is the main place where you write code, run Spark jobs, process data, build data pipelines, and work on analytics or machine learning projects.
+
+You will land on the Azure Databricks service page.
+
+1. Click Create
 
 <img width="1436" height="617" alt="image" src="https://github.com/user-attachments/assets/94e5c720-1170-4a1d-88df-93300d47008a" />
 
