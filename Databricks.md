@@ -1,35 +1,232 @@
 # Databricks in Azure
 
+## Open Azure Databricks from Azure Portal
+
 To open Azure Databricks from the Azure Portal, follow these steps:
 
-1. Go to Azure Portal using the link below:
+1. Go to Azure Portal using the link below:  
+   https://portal.azure.com
 
-     https://portal.azure.com
+2. In the top search bar, type **Azure Databricks**
 
-2. In the top search bar, type Azure Databricks
+3. Click **Azure Databricks** from the search results
 
-3. Click Azure Databricks from the search results
+![Azure Databricks Search](https://github.com/user-attachments/assets/8ed5ac34-afc0-4efd-8c3a-43bacc9bad33)
 
-<img width="1641" height="345" alt="image" src="https://github.com/user-attachments/assets/8ed5ac34-afc0-4efd-8c3a-43bacc9bad33" />
+---
+
+## Create Azure Databricks Workspace
 
 After you click Azure Databricks from the search results, follow these steps to create a new Azure Databricks workspace.
 
-Azure Databricks Workspace is a cloud-based working environment in Azure where you create and manage Databricks resources like:
-Notebooks, Clusters, Jobs, Workflows, Tables, Libraries, Machine learning experiments.
+**Azure Databricks Workspace** is a cloud-based working environment in Azure where you create and manage Databricks resources like:
 
-Azure Databricks Workspace is needed to create, manage, run, and collaborate on big data, ETL, analytics, AI/ML, and Lakehouse workloads in Azure.
+- Notebooks  
+- Clusters  
+- Jobs  
+- Workflows  
+- Tables  
+- Libraries  
+- Machine learning experiments  
 
-In simple words:
-Azure Databricks Workspace is the main place where you write code, run Spark jobs, process data, build data pipelines, and work on analytics or machine learning projects.
+Azure Databricks Workspace is needed to create, manage, run, and collaborate on:
+
+- Big data processing  
+- ETL pipelines  
+- Analytics  
+- AI/ML workloads  
+- Lakehouse architecture  
+
+### In simple words:
+
+Azure Databricks Workspace is the main place where you:
+- Write code  
+- Run Spark jobs  
+- Process data  
+- Build data pipelines  
+- Work on analytics or machine learning projects  
+
+---
 
 You will land on the Azure Databricks service page.
 
-1. Click Create
+1. Click **Create**
 
-<img width="1436" height="617" alt="image" src="https://github.com/user-attachments/assets/94e5c720-1170-4a1d-88df-93300d47008a" />
+![Create Workspace](https://github.com/user-attachments/assets/94e5c720-1170-4a1d-88df-93300d47008a)
 
+---
+
+## Workspace Configuration
+
+In this step, we configure the basic details required to create an Azure Databricks workspace, including:
+
+- Subscription  
+- Resource Group  
+- Workspace Name  
+- Region  
+- Pricing Tier  
+- Workspace Type  
+
+One of the key decisions in this screen is selecting the **Workspace Type**, where Azure Databricks provides two options.
+
+---
+
+## Serverless Workspace
+
+When **Serverless** is selected:
+
+- No infrastructure setup is required  
+- Databricks automatically manages compute resources  
+- Default storage and compute are provisioned by Databricks  
+- Clusters are not manually created for most workloads  
+- Compute starts instantly when a job or notebook runs and stops automatically after execution  
+
+### 👉 This option is best for:
+
+- Beginners and learning  
+- Quick development and testing  
+- SQL and notebook-based workloads  
+- Teams that do not want to manage clusters  
+
+---
+
+## Hybrid Workspace
+
+When **Hybrid** is selected:
+
+- Both Serverless compute and Classic (user-managed) compute are available  
+- You can choose when to use serverless and when to create your own clusters  
+- More flexibility and control over infrastructure  
+
+### 👉 This option is best for:
+
+- Production environments  
+- Custom Spark jobs and ETL pipelines  
+- Advanced networking (VNet, private access)  
+- Scenarios requiring full control over clusters and configurations  
 
 <img width="1010" height="840" alt="image" src="https://github.com/user-attachments/assets/a0f59e60-ab97-47c0-8368-3a005de94bbf" />
+
+I have selected **Serverless** for learning purpose.
+
+After selecting Serverless and proceeding, we are taken to the **Networking configuration** page.
+
+---
+
+## Networking Configuration
+
+In this step, we configure how the Azure Databricks workspace connects to networks, whether it is public, private, or secured.
+
+This section controls:
+
+- Network security
+- Public vs private access
+- VNet (Virtual Network) integration
+- Private endpoints
+
+---
+## Networking Configuration (Simple Explanation)
+
+In this step, we decide how secure and accessible our Databricks workspace will be.
+
+---
+
+### Secure Cluster Connectivity (No Public IP)
+
+**Option Selected: Yes**
+
+- Clusters do not have public IP addresses  
+- They are not exposed to the internet  
+- Communication happens securely within Azure  
+
+👉 This improves security and is recommended for production environments.
+
+---
+
+### Deploy in Your Own Virtual Network (VNet)
+
+**Option Selected: No**
+
+When set to **No**:
+
+- Azure Databricks manages networking automatically  
+- No need to create VNets or subnets  
+
+When set to **Yes**:
+
+- You must create and manage your own VNet  
+- You get full control over networking and security  
+
+👉 For learning, keeping this as **No** is recommended.
+
+---
+
+### Allow Public Network Access
+
+**Option Selected: Enabled**
+
+When Enabled:
+
+- Workspace can be accessed over the internet  
+- Easy to use and access from browser  
+
+When Disabled:
+
+- Only private network access is allowed  
+- Requires private endpoints  
+
+👉 Enabled is suitable for learning and development.
+
+---
+
+### Required NSG Rules (Network Security Group)
+
+**Option Selected: All Rules**
+
+- Allows all required network traffic  
+- Ensures Databricks services work properly  
+
+👉 Recommended to keep default settings.
+
+---
+
+### Private Endpoints
+
+- Not configured in this setup  
+
+Private endpoints provide:
+
+- Private connection to Databricks workspace  
+- No exposure to public internet  
+
+👉 Not required for learning setups.
+
+---
+
+## Summary of Configuration
+
+| Setting | Selected Value | Purpose |
+|--------|---------------|--------|
+| Secure Cluster Connectivity | Yes | No public IP for clusters |
+| VNet Injection | No | Databricks-managed network |
+| Public Network Access | Enabled | Allows internet access |
+| NSG Rules | All Rules | Default connectivity |
+| Private Endpoints | Not configured | No private access |
+
+---
+
+## Final Understanding
+
+In this step, we define:
+
+- Security level of the workspace  
+- How users access the workspace  
+- Whether it is public or private  
+
+---
+
+### Learning Setup
+
 
 <img width="1862" height="843" alt="image" src="https://github.com/user-attachments/assets/301ff043-9d28-4ac6-bbdc-faf685a0cdea" />
 
