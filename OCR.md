@@ -1,0 +1,6 @@
+OCR
+Library: PaddleOCR
+PaddleOCR was chosen over Tesseract primarily because it is significantly more accurate on modern documents — especially anything with mixed layouts, tables, or non-standard fonts — and handles multi-column text better. Tesseract struggles with anything that is not clean single-column body text without heavy preprocessing.
+Lazy loading keeps startup time fast. OCR is heavy — it loads deep learning models into memory — so you only pay that cost if a scanned page is actually detected.
+Scanned page detection uses a scoring system rather than blindly OCR-ing everything. Three signals are combined: low native word count (PyMuPDF found almost nothing), high image coverage on the page (a large raster image occupies most of the page area), and short extracted text length. A page that scores high on all three is almost certainly a scanned image rather than a native PDF page. This avoids wasting OCR time on pages that already have good native text.
+The 100-page cap is a practical guardrail. OCR is orders of magnitude slower than native extraction, and a 500-page document where 300 pages are scanned would be unusably slow without a limit.
